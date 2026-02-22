@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>بوابة ينبع الرقمية - يوم التأسيس</title>
+    <style>
+        /* التنسيق الأساسي CSS */
+        body { font-family: 'Arial', sans-serif; margin: 0; background: #f9f9f9; }
+        header { background: #006C35; color: white; text-align: center; padding: 20px; border-bottom: 4px solid #c1a35f; }
+        
+        /* قائمة التنقل (التي تجعلها تبدو كصفحات منفصلة) */
+        nav { background: #333; display: flex; justify-content: center; sticky: top; }
+        nav button { 
+            background: none; border: none; color: white; padding: 15px 20px; 
+            cursor: pointer; font-size: 16px; font-weight: bold; transition: 0.3s;
+        }
+        nav button:hover { background: #c1a35f; }
+        nav button.active { background: #006C35; border-bottom: 3px solid #c1a35f; }
+
+        .container { max-width: 900px; margin: 30px auto; background: white; padding: 30px; border-radius: 15px; shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        
+        /* إخفاء الصفحات غير النشطة */
+        .page { display: none; animation: fadeIn 0.5s; }
+        .page.active { display: block; }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        h2 { color: #006C35; border-right: 5px solid #c1a35f; padding-right: 15px; }
+        .info-box { background: #f0f7f3; padding: 20px; border-radius: 10px; margin: 15px 0; border: 1px solid #d1e7dd; }
+        footer { text-align: center; padding: 20px; background: #222; color: #888; font-size: 14px; }
+        .badge { background: #c1a35f; color: white; padding: 5px 15px; border-radius: 50px; font-size: 12px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="badge">مشروع مدينة رقمية - اعتزاز بجذورنا</div>
+    <h1>موسوعة ينبع الإلكترونية</h1>
+    <p>بمناسبة يوم التأسيس: ثلاثة قرون من الأصالة</p>
+</header>
+
+<nav>
+    <button class="active" onclick="showPage('home')">الرئيسية</button>
+    <button onclick="showPage('history')">ينبع التاريخية</button>
+    <button onclick="showPage('industrial')">ينبع الصناعية</button>
+    <button onclick="showPage('tourism')">السياحة والترفيه</button>
+    <button onclick="showPage('vision')">رؤية 2030</button>
+</nav>
+
+<div class="container">
+    
+    <div id="home" class="page active">
+        <h2>مرحباً بكم في ينبع</h2>
+        <p>تعتبر مدينة ينبع من أهم المدن الساحلية في المملكة العربية السعودية، حيث تدمج بين التاريخ العريق لمدينة "ينبع النخل" والنهضة الحديثة في "ينبع الصناعية".</p>
+        <div class="info-box">
+            <strong>لماذا ينبع؟</strong><br>
+            تلقب بلؤلؤة البحر الأحمر، وهي وجهة عالمية للغواصين ومحبي الهدوء وعبق التاريخ.
+        </div>
+    </div>
+
+    <div id="history" class="page">
+        <h2>ينبع التاريخية (حي البلد)</h2>
+        <p>بمناسبة <b>يوم التأسيس</b>، نستذكر تاريخ ينبع كمركز تجاري هام. حي "الصور" التاريخي يضم بيوت التجار القديمة المبنية من المرجان.</p>
+        <ul>
+            <li>سوق الليل الشعبي: أقدم أسواق البحر الأحمر.</li>
+            <li>بيت اللورنس: أحد المعالم التاريخية الشهيرة.</li>
+            <li>الميناء القديم: بوابة القوافل عبر القرون.</li>
+        </ul>
+    </div>
+
+    <div id="industrial" class="page">
+        <h2>ينبع الصناعية (الهيئة الملكية)</h2>
+        <p>تعتبر ينبع الصناعية من أذكى وأجمل المدن الصناعية في العالم. هي قاعدة اقتصادية ضخمة للمملكة.</p>
+        <div class="info-box">
+            تتميز بالتخطيط العمراني الفريد، والمساحات الخضراء الواسعة، وشاطئ "الواجهة البحرية" الذي يعتبر الأجمل في المنطقة.
+        </div>
+    </div>
+
+    <div id="tourism" class="page">
+        <h2>أبرز المعالم السياحية</h2>
+        <p>إذا كنت تزور ينبع، فلا تفوت هذه الأماكن:</p>
+        <ol>
+            <li><b>شاطئ الهيئة الملكية:</b> هدوء وخدمات متكاملة.</li>
+            <li><b>جزيرة النورس:</b> تحفة معمارية وطبيعية.</li>
+            <li><b>منطقة الغوص:</b> حيث الشعاب المرجانية النادرة.</li>
+        </ol>
+    </div>
+
+    <div id="vision" class="page">
+        <h2>ينبع في رؤية 2030</h2>
+        <p>بناءً على تطلعات القيادة، تتحول ينبع إلى مدينة ذكية بالكامل مع مشاريع سياحية كبرى تخدم جودة الحياة.</p>
+        <div class="info-box" style="text-align: center;">
+             المستقبل يبدأ من هنا، بهوية وطنية رقمية نفخر بها.
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>تم تطوير الموقع بواسطة الطالبة لمشروع المهارات الرقمية</p>
+    <p>جميع الحقوق محفوظة &copy; 2026</p>
+</footer>
+
+<script>
+    function showPage(pageId) {
+        // إخفاء كل الصفحات
+        const pages = document.querySelectorAll('.page');
+        pages.forEach(p => p.classList.remove('active'));
+
+        // إلغاء تفعيل كل الأزرار
+        const buttons = document.querySelectorAll('nav button');
+        buttons.forEach(b => b.classList.remove('active'));
+
+        // إظهار الصفحة المطلوبة وتفعيل زرها
+        document.getElementById(pageId).classList.add('active');
+        event.currentTarget.classList.add('active');
+    }
+</script>
+
+</body>
+</html>
